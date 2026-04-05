@@ -1,0 +1,16 @@
+GET http://localhost:3000/api/products
+
+
+###
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+  "id": 6,
+  "name": "X-Bacon Supreme",
+  "description": "Blend 240g, bacon crocante, cheddar duplo e molho barbecue",
+  "price": 32.9,
+  "category": "burger"
+}
+###
+DELETE http://localhost:3000/api/products?id=6
